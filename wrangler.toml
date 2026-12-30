@@ -1,3 +1,6 @@
 name = "test"
 main = "_worker.js"
 compatibility_date = "2026-12-15"
+[[kv_namespaces]]
+binding = "KV"
+id = "5b570784c01c4d0fa9a5753c96b307be"
